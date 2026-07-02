@@ -1,8 +1,7 @@
-amazon-frontend/node_modules
-amazon-backend/node_modules
+amazon-frontend/node_modules/
+amazon-backend/node_modules/
 
-amazon-frontend/dist
-amazon-backend/dist
-
+amazon-frontend/dist/
+amazon-backend/dist/
 amazon-backend/.env
-.env
+
